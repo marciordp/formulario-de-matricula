@@ -21,3 +21,8 @@ legend {
   display: flex;
   flex-direction: column;
 }
+
+fieldset + fieldset {
+  margin-top: 3rem;
+  
+}
